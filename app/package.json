@@ -65,7 +65,7 @@
         "@cspell/dict-bash": "^4.2.3",
         "@cspell/dict-en-gb": "^5.0.30",
         "@cspell/dict-node": "^5.0.9",
-        "@cspell/dict-python": "^4.2.29",
+        "@cspell/dict-python": "^4.5.4",
         "@cspell/dict-shell": "^1.2.0",
         "@cspell/dict-typescript": "^3.2.3",
         "@eslint/js": "^10.0.1",
