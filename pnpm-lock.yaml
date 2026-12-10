@@ -200,8 +200,8 @@ importers:
         specifier: ^2.10.5
         version: 2.12.2(eslint@10.15.0(jiti@2.7.0)(supports-color@8.1.1))
       globals:
-        specifier: ^17.7.0
-        version: 17.14.0
+        specifier: ^17.15.0
+        version: 17.15.0
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
@@ -1906,8 +1906,8 @@ packages:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
     engines: {node: '>=20'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globby@16.2.4:
@@ -4085,7 +4085,7 @@ snapshots:
   eslint-plugin-playwright@2.12.2(eslint@10.15.0(jiti@2.7.0)(supports-color@8.1.1)):
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)(supports-color@8.1.1)
-      globals: 17.14.0
+      globals: 17.15.0
 
   eslint-scope@9.1.2:
     dependencies:
@@ -4229,7 +4229,7 @@ snapshots:
     dependencies:
       ini: 6.0.0
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globby@16.2.4:
     dependencies:
