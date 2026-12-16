@@ -108,7 +108,7 @@
         "@cspell/dict-typescript": "^3.2.3",
         "@eslint/js": "^10.0.1",
         "@faker-js/faker": "^10.5.0",
-        "@rollup/plugin-replace": "^6.0.3",
+        "@rollup/plugin-replace": "^6.1.0",
         "@types/node": "^26.6.11",
         "@vitest/browser": "^5.1.2",
         "@vitest/browser-playwright": "^4.1.10",
