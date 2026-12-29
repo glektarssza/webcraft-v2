@@ -62,7 +62,7 @@
         "@webcraft/logging": "workspace:*"
     },
     "devDependencies": {
-        "@cspell/dict-bash": "^4.2.3",
+        "@cspell/dict-bash": "^4.2.4",
         "@cspell/dict-en-gb": "^5.0.30",
         "@cspell/dict-node": "^5.0.9",
         "@cspell/dict-python": "^4.5.4",
