@@ -240,8 +240,8 @@ importers:
         specifier: ^4.2.4
         version: 4.2.4
       '@cspell/dict-en-gb':
-        specifier: ^5.0.30
-        version: 5.0.38
+        specifier: ^5.0.41
+        version: 5.0.41
       '@cspell/dict-node':
         specifier: ^5.0.9
         version: 5.0.9
@@ -321,8 +321,8 @@ importers:
         specifier: ^4.2.4
         version: 4.2.4
       '@cspell/dict-en-gb':
-        specifier: ^5.0.30
-        version: 5.0.38
+        specifier: ^5.0.41
+        version: 5.0.41
       '@cspell/dict-node':
         specifier: ^5.0.9
         version: 5.0.9
@@ -409,8 +409,8 @@ importers:
         specifier: ^4.2.4
         version: 4.2.4
       '@cspell/dict-en-gb':
-        specifier: ^5.0.30
-        version: 5.0.38
+        specifier: ^5.0.41
+        version: 5.0.41
       '@cspell/dict-node':
         specifier: ^5.0.9
         version: 5.0.9
@@ -654,8 +654,8 @@ packages:
   '@cspell/dict-en-gb-mit@3.1.32':
     resolution: {integrity: sha512-bEASyTAzXLowmFWrZIJjeAeCpY9g3jcYDO3tVyFDL/UaAuz0UvCVgOEyg+Ym7bclijqvXmj0xXOD/cW2XWG8iw==}
 
-  '@cspell/dict-en-gb@5.0.38':
-    resolution: {integrity: sha512-xLuoDSM5tzEF2fpQWNE4QXxZCNdjkZbdRQ7xTjrjqJGHwOjNlSLvZoh/GYQsQ1ROLe/jXPENbQn5M5DhjrSaDg==}
+  '@cspell/dict-en-gb@5.0.41':
+    resolution: {integrity: sha512-8XDJgZfQAouIzPhzWl9Vm7U5KtJkMOsz1tjh4GZx1frQa92b1ilnX/Ezlwr9U9smDCHksjcTvK7Sr0Wnhnhw5Q==}
 
   '@cspell/dict-en_us@4.4.43':
     resolution: {integrity: sha512-RK0zfFXSPi0G/zmV9YgUhS2xw9eTV/8DtQ+ouLIiRZ8ejWRt2zhAonu5di+qmIhzhQ62fg7d3tMz3WwRy82yJA==}
@@ -2915,7 +2915,7 @@ snapshots:
 
   '@cspell/dict-en-gb-mit@3.1.32': {}
 
-  '@cspell/dict-en-gb@5.0.38': {}
+  '@cspell/dict-en-gb@5.0.41': {}
 
   '@cspell/dict-en_us@4.4.43': {}
 
